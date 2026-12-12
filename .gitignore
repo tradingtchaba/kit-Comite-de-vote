@@ -1,0 +1,4 @@
+config.json
+votes/*.md
+!votes/README.md
+__pycache__/

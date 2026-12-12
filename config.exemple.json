@@ -1,0 +1,11 @@
+{
+ "cryptos": [
+  "BTC-USD"
+ ],
+ "marches": [
+  "BTC-USD"
+ ],
+ "risque_par_trade_pct": 0.5,
+ "votes_requis": 10,
+ "note": "Symboles Yahoo Finance : BTC-USD bitcoin, ETH-USD ethereum, SOL-USD solana, DOGE-USD dogecoin. Garde la meme liste dans cryptos et marches."
+}
